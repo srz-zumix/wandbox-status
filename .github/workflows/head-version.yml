@@ -6,7 +6,7 @@ on:
 
 jobs:
   make-docs:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v6
     - name: Set up Python 3.9
