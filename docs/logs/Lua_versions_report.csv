@@ -1469,6 +1469,7 @@
 2026-12-31 21:22, succeeded
 2027-01-01 09:23, succeeded
 2027-01-01 21:22, succeeded
+2027-01-02 09:21, succeeded
 --- lua-5.3.6
 2022-01-10 09:35, succeeded
 2022-01-10 21:31, succeeded
@@ -4965,6 +4966,7 @@
 2026-12-31 21:22, failed
 2027-01-01 09:23, failed
 2027-01-01 21:22, failed
+2027-01-02 09:21, failed
 --- lua-5.2.4
 2022-01-10 09:35, succeeded
 2022-01-10 21:31, succeeded
@@ -8461,6 +8463,7 @@
 2026-12-31 21:22, failed
 2027-01-01 09:23, failed
 2027-01-01 21:22, failed
+2027-01-02 09:21, failed
 --- luajit-2.0.5
 2021-08-03 09:02, succeeded
 2021-08-04 09:02, succeeded
@@ -12266,6 +12269,7 @@
 2026-12-31 21:22, succeeded
 2027-01-01 09:23, succeeded
 2027-01-01 21:22, succeeded
+2027-01-02 09:22, succeeded
 --- luajit-2.0.4
 2021-08-03 09:02, succeeded
 2021-08-04 09:02, succeeded
@@ -16071,6 +16075,7 @@
 2026-12-31 21:22, succeeded
 2027-01-01 09:23, succeeded
 2027-01-01 21:22, succeeded
+2027-01-02 09:22, succeeded
 --- luajit-2.0.3
 2021-08-03 09:02, succeeded
 2021-08-04 09:02, succeeded
@@ -19876,3 +19881,4 @@
 2026-12-31 21:22, succeeded
 2027-01-01 09:23, succeeded
 2027-01-01 21:22, succeeded
+2027-01-02 09:22, succeeded
